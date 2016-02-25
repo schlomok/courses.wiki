@@ -1,6 +1,3 @@
-Learning How to Learn
-=====================
-
 Course Information
 ------------------
 
